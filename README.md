@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30647890/README.md)
 # Customer Churn Prediction & Retention Dashboard
 
 An end-to-end data science project that predicts which telecom customers are likely to churn, explains *why* using SHAP, and surfaces the results in a live, interactive dashboard for a retention team to act on.
